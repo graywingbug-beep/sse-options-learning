@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>期权学习通 | 上交所期权投资者资格考试辅导</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📈</text></svg>">
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="菜单">☰</button>
+  <div class="brand" onclick="location.hash='#/home'">
+    <span class="brand-logo">期权学习通</span>
+    <span class="brand-sub">上交所期权投资者资格考试辅导</span>
+  </div>
+  <div class="topbar-right">
+    <button class="btn ghost small" onclick="showAbout()">关于本应用</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="sidebar">
+    <div class="nav-group">
+      <a class="nav-link" data-route="home" href="#/home"><span class="nav-ico">🏠</span>首页</a>
+      <a class="nav-link" data-route="learn" href="#/learn"><span class="nav-ico">📚</span>知识点学习</a>
+      <a class="nav-link" data-route="diagrams" href="#/diagrams"><span class="nav-ico">📊</span>盈亏图解</a>
+      <a class="nav-link" data-route="practice" href="#/practice"><span class="nav-ico">✏️</span>章节刷题</a>
+      <a class="nav-link" data-route="exam" href="#/exam"><span class="nav-ico">🎯</span>模拟考试</a>
+      <a class="nav-link" data-route="wrong" href="#/wrong"><span class="nav-ico">🔁</span>错题本</a>
+      <a class="nav-link" data-route="glossary" href="#/glossary"><span class="nav-ico">📖</span>术语词典</a>
+      <a class="nav-link" data-route="formulas" href="#/formulas"><span class="nav-ico">🧮</span>公式速查</a>
+      <a class="nav-link" data-route="outline" href="#/outline"><span class="nav-ico">🗂️</span>考试大纲</a>
+    </div>
+    <div class="sidebar-foot">
+      <div id="progressMini"></div>
+    </div>
+  </nav>
+  <div class="mask" id="mask"></div>
+  <main class="content" id="app"></main>
+</div>
+
+<!-- 学习弹层 -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-mask" onclick="closeModal()"></div>
+  <div class="modal-body">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="js/knowledge1.js"></script>
+<script src="js/knowledge2.js"></script>
+<script src="js/knowledge3.js"></script>
+<script src="js/knowledge4.js"></script>
+<script src="js/knowledge5.js"></script>
+<script src="js/questions1.js"></script>
+<script src="js/questions2.js"></script>
+<script src="js/questions3.js"></script>
+<script src="js/data_extra.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
